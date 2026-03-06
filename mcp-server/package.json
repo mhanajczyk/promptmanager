@@ -1,0 +1,11 @@
+{
+  "name": "prompt-manager-mcp",
+  "version": "1.0.0",
+  "type": "module",
+  "bin": {
+    "prompt-manager-mcp": "./index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  }
+}
